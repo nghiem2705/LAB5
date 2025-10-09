@@ -300,8 +300,8 @@ static void MX_GPIO_Init(void)
 /* USER CODE BEGIN 4 */
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim) {
 	if (htim->Instance == htim2.Instance) {
-		timerRun();
-		 led_7seg_display();
+//		timerRun();
+		led_7seg_display();
 	}
 }
 /* USER CODE END 4 */

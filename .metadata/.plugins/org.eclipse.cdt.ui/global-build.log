@@ -34,3 +34,25 @@ Finished building: default.size.stdout
  
 Finished building: LAB2.list
  
+16:40:47 **** Build of configuration Debug for project LAB2 ****
+make -j4 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:99:3: warning: implicit declaration of function 'led_7seg_set_digit' [-Wimplicit-function-declaration]
+   99 |   led_7seg_set_digit(2, 0, 0);
+      |   ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'HAL_TIM_PeriodElapsedCallback':
+../Core/Src/main.c:304:17: warning: implicit declaration of function 'led_7seg_display' [-Wimplicit-function-declaration]
+  304 |                 led_7seg_display();
+      |                 ^~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "LAB2.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Admin\Documents\LAB_HTN\LAB2\STM32F407ZGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="LAB2.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: LAB2.elf
+ 
+arm-none-eabi-size  LAB2.elf 
+arm-none-eabi-objdump -h -S LAB2.elf  > "LAB2.list"
+   text	   data	    bss	    dec	    hex	filename
+  10856	     28	   1812	  12696	   3198	LAB2.elf
+Finished building: default.size.stdout
+ 
+Finished building: LAB2.list
+ 

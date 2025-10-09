@@ -840,3 +840,7 @@
 2025-10-09 15:31:35,700 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 1928mS.
 2025-10-09 15:31:35,701 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
 2025-10-09 15:31:35,705 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-10-09 16:38:16,527 [INFO] Activator:176 - 
+
+
+2025-10-09 16:38:16,527 [INFO] Activator:177 - !SESSION log4j initialized
