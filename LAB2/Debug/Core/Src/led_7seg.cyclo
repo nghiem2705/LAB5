@@ -1,0 +1,6 @@
+../Core/Src/led_7seg.c:23:6:led_7seg_init	1
+../Core/Src/led_7seg.c:33:6:led_7seg_display	5
+../Core/Src/led_7seg.c:72:6:led_7seg_set_digit	3
+../Core/Src/led_7seg.c:86:6:led_7seg_set_colon	2
+../Core/Src/led_7seg.c:102:6:led_7seg_debug_turn_on	3
+../Core/Src/led_7seg.c:117:6:led_7seg_debug_turn_off	3
