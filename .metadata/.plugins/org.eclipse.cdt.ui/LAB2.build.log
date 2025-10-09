@@ -1,19 +1,17 @@
-15:34:56 **** Incremental Build of configuration Debug for project LAB2 ****
+15:35:17 **** Incremental Build of configuration Debug for project LAB2 ****
 make -j4 all 
 arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
-In file included from ../Core/Inc/stm32f4xx_hal_conf.h:275,
-                 from ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h:29,
-                 from ../Core/Inc/main.h:30,
-                 from ../Core/Src/main.c:20:
-../Core/Src/main.c: In function 'SystemClock_Config':
-../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h:510:40: error: expected ',' or ';' before 'do'
-  510 | #define __HAL_RCC_PWR_CLK_ENABLE()     do { \
-      |                                        ^~
-../Core/Src/main.c:127:3: note: in expansion of macro '__HAL_RCC_PWR_CLK_ENABLE'
-  127 |   __HAL_RCC_PWR_CLK_ENABLE();
-      |   ^~~~~~~~~~~~~~~~~~~~~~~~
-make: *** [Core/Src/subdir.mk:40: Core/Src/main.o] Error 1
-"make -j4 all" terminated with exit code 2. Build might be incomplete.
+arm-none-eabi-gcc -o "LAB2.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Admin\Documents\LAB_HTN\LAB2\STM32F407ZGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="LAB2.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: LAB2.elf
+ 
+arm-none-eabi-size  LAB2.elf 
+arm-none-eabi-objdump -h -S LAB2.elf  > "LAB2.list"
+   text	   data	    bss	    dec	    hex	filename
+   9548	     12	   1812	  11372	   2c6c	LAB2.elf
+Finished building: default.size.stdout
+ 
+Finished building: LAB2.list
+ 
 
-15:34:56 Build Failed. 2 errors, 0 warnings. (took 551ms)
+15:35:19 Build Finished. 0 errors, 0 warnings. (took 1s.350ms)
 
