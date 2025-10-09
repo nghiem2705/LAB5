@@ -96,6 +96,10 @@ int main(void)
   /* USER CODE BEGIN 2 */
   HAL_TIM_Base_Start_IT(&htim2);
   setTimer(1000, 0);
+  led_7seg_set_digit(2, 0, 0);
+  led_7seg_set_digit(0, 1, 0);
+  led_7seg_set_digit(2, 2, 0);
+  led_7seg_set_digit(5, 3, 0);
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -106,8 +110,8 @@ int main(void)
 
     /* USER CODE BEGIN 3 */
 	  if (timer_flag[0] >= 1) {
-		  HAL_GPIO_TogglePin(LED_DEBUG_GPIO_Port, LED_DEBUG_Pin);
-		  setTimer(1000, 0);
+		 led_7seg_display();
+		  setTimer(1, 0);
 	  }
   }
   /* USER CODE END 3 */
