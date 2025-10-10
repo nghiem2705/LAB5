@@ -1408,3 +1408,8 @@
 2025-10-10 19:13:53,835 [INFO] WebApp:225 - Starting web application
 2025-10-10 19:13:53,835 [INFO] WebApp:593 - Web application path used C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\db\plugins\mcufinder\reactClient1\index.html
 2025-10-10 19:13:53,973 [INFO] UserAuth:487 - Internet connection configuration mode: 1
+2025-10-10 19:27:26,343 [INFO] Activator:176 - 
+
+
+2025-10-10 19:27:26,346 [INFO] Activator:177 - !SESSION log4j initialized
+2025-10-10 19:27:32,530 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
