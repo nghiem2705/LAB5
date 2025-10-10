@@ -22,6 +22,7 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "software_timer.h"
+#include "led_7seg.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -95,11 +96,12 @@ int main(void)
   MX_TIM2_Init();
   /* USER CODE BEGIN 2 */
   HAL_TIM_Base_Start_IT(&htim2);
-  setTimer(1000, 0);
-  led_7seg_set_digit(2, 0, 0);
-  led_7seg_set_digit(0, 1, 0);
-  led_7seg_set_digit(2, 2, 0);
-  led_7seg_set_digit(5, 3, 0);
+  setTimer(1, 0);
+  led_7seg_set_digit(1, 0, 0);
+  led_7seg_set_digit(5, 1, 0);
+  led_7seg_set_digit(4, 2, 0);
+  led_7seg_set_digit(7, 3, 0);
+  led_7seg_set_colon (0);
   /* USER CODE END 2 */
 
   /* Infinite loop */
