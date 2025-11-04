@@ -52,6 +52,12 @@ default.size.stdout \
 OBJDUMP_LIST += \
 LAB2.list \
 
+OBJCOPY_HEX += \
+LAB2.hex \
+
+OBJCOPY_BIN += \
+LAB2.bin \
+
 
 # All Target
 all: main-build
@@ -75,12 +81,22 @@ LAB2.list: $(EXECUTABLES) makefile objects.list $(OPTIONAL_TOOL_DEPS)
 	@echo 'Finished building: $@'
 	@echo ' '
 
+LAB2.hex: $(EXECUTABLES) makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-objcopy  -O ihex $(EXECUTABLES) "LAB2.hex"
+	@echo 'Finished building: $@'
+	@echo ' '
+
+LAB2.bin: $(EXECUTABLES) makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-objcopy  -O binary $(EXECUTABLES) "LAB2.bin"
+	@echo 'Finished building: $@'
+	@echo ' '
+
 # Other Targets
 clean:
-	-$(RM) LAB2.elf LAB2.list LAB2.map default.size.stdout
+	-$(RM) LAB2.bin LAB2.elf LAB2.hex LAB2.list LAB2.map default.size.stdout
 	-@echo ' '
 
-secondary-outputs: $(SIZE_OUTPUT) $(OBJDUMP_LIST)
+secondary-outputs: $(SIZE_OUTPUT) $(OBJDUMP_LIST) $(OBJCOPY_HEX) $(OBJCOPY_BIN)
 
 fail-specified-linker-script-missing:
 	@echo 'Error: Cannot find the specified linker script. Check the linker settings in the build configuration.'
